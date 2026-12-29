@@ -4,7 +4,7 @@ A golf shot simulator in Python that teaches itself to hit the target. It launch
 
 I wrote the physics from scratch, including the vector math. Pygame only handles the drawing.
 
-![Mini golf mode, first generation](images/mini-golf-generation-1.png)
+![Mini golf mode, first generation](mini-golf-generation-1.png)
 
 *Mini golf mode: 1,000 putts in the first generation, on a course with walls, a hill and a valley.*
 
